@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <title>Grist Invoice</title>
 
-    <!-- A template for showing an invoice in a Custom Widget in Grist. -->
+    <!-- A template for showing an Estimate in a Custom Widget in Grist. -->
     <!-- Uses Vue.js, moment, and the Grist Plugin API -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.5.3/vue.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.27.0/moment.min.js"></script>
@@ -39,11 +39,11 @@
         <div class="top">
           <div class="block">
             <div class="header">
-              <div class="meta title">Invoice</div>
+              <div class="meta title">Estimate</div>
             </div>
-            <div class="info"><span class="meta">Invoice Number</span> #{{ invoice.Number }}</div>
+            <div class="info"><span class="meta">Estimate Date</span> #{{ invoice.Number }}</div>
             <div class="info" v-if="invoice.Issued"><div class="meta date-tag">Issued</div> {{ invoice.Issued | asDate }}</div>
-            <div class="info" v-if="invoice.Due"><div class="meta date-tag">Due</div> {{ invoice.Due | asDate }}</div>
+            <div class="info" v-if="invoice.Due"><div class="meta date-tag">Valid to</div> {{ invoice.Due | asDate }}</div>
           </div>
           
           <div class="supplier">
